@@ -1,0 +1,92 @@
+[
+  {
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "JavaScript"],
+    "answer": 4
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which CSS property is used to change text color?",
+    "options": ["font-style", "text-color", "color", "background-color"],
+    "answer": 3
+  },
+  {
+    "question": "Which company developed JavaScript?",
+    "options": ["Microsoft", "Netscape", "Google", "Oracle"],
+    "answer": 2
+  },
+  {
+    "question": "Which symbol is used for comments in JavaScript?",
+    "options": ["//", "<!-- -->", "#", "**"],
+    "answer": 1
+  },
+  {
+    "question": "Which method converts JSON data into a JavaScript object?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "JSON.convert()",
+      "JSON.object()"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which keyword is used to declare a variable in JavaScript?",
+    "options": ["var", "int", "string", "define"],
+    "answer": 1
+  },
+  {
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": 2
+  },
+  {
+    "question": "Which CSS layout system is best for one-dimensional layouts?",
+    "options": ["Grid", "Flexbox", "Float", "Position"],
+    "answer": 2
+  },
+  {
+    "question": "What is the output type of typeof null in JavaScript?",
+    "options": ["null", "undefined", "object", "string"],
+    "answer": 3
+  },
+  {
+    "question": "Which React hook is used for state management?",
+    "options": ["useFetch", "useEffect", "useState", "useRef"],
+    "answer": 3
+  },
+  {
+    "question": "Which operator is used for strict equality in JavaScript?",
+    "options": ["=", "==", "===", "!="],
+    "answer": 3
+  },
+  {
+    "question": "Which function is used to print output in the browser console?",
+    "options": [
+      "console.log()",
+      "print()",
+      "document.write()",
+      "alert()"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which HTML element is used for inserting an image?",
+    "options": ["<image>", "<img>", "<picture>", "<src>"],
+    "answer": 2
+  },
+  {
+    "question": "Which JavaScript method is used to add an element at the end of an array?",
+    "options": ["push()", "pop()", "shift()", "concat()"],
+    "answer": 1
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "task": "go to the school",
+    "done": false
+  },
+  {
+    "task": "see the movie",
+    "done": false
+  },
+  {
+    "task": "go to market",
+    "done": false
+  }
+]
